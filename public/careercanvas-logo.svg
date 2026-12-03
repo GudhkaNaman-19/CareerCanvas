@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" role="img" aria-labelledby="title">
+  <title id="title">CareerCanvas</title>
+  <rect x="5" y="5" width="90" height="90" rx="22" fill="#4F46E5"/>
+  <rect x="25" y="23" width="50" height="54" rx="5" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+  <rect x="34" y="32" width="14" height="16" rx="2" fill="#C4B5FD"/>
+  <path d="M55 34 H66 M55 44 H66 M34 57 H66 M34 66 H57" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+</svg>

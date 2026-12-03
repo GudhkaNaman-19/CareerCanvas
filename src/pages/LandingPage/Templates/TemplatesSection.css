@@ -1,0 +1,263 @@
+/* ========================================
+   TEMPLATES SECTION
+   ======================================== */
+
+.templates-section {
+  padding-block: var(--spacing-80);
+  background-color: var(--color-background);
+}
+
+.templates-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--spacing-24);
+}
+
+.template-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+
+  transition:
+    box-shadow var(--transition-normal),
+    border-color var(--transition-normal);
+}
+
+.template-card:hover {
+  border-color: #c7d2fe;
+  box-shadow: var(--landing-shadow-md);
+}
+
+/* Template Preview */
+
+.template-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: var(--spacing-24);
+  background-color: #eef2f7;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.resume-paper {
+  width: 100%;
+  max-width: 300px;
+  aspect-ratio: 210 / 297;
+  overflow: hidden;
+
+  padding: var(--spacing-20);
+
+  background-color: #ffffff;
+  color: #1e293b;
+  box-shadow: var(--landing-shadow-md);
+
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.resume-header {
+  margin-bottom: var(--spacing-16);
+}
+
+.resume-header h3 {
+  color: #1e3a5f;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.resume-header p {
+  margin-top: 3px;
+  font-size: 9px;
+}
+
+.resume-section {
+  margin-bottom: var(--spacing-12);
+}
+
+.resume-section h4 {
+  margin-bottom: var(--spacing-4);
+
+  color: #1e3a5f;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.resume-section strong {
+  font-size: 9px;
+}
+
+.resume-section ul {
+  margin-top: var(--spacing-4);
+  padding-left: var(--spacing-12);
+}
+
+/* Classic Resume */
+
+.resume-classic .resume-header {
+  padding-bottom: var(--spacing-12);
+  border-bottom: 2px solid #1e3a5f;
+}
+
+.resume-classic .resume-section h4 {
+  padding-bottom: 3px;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+/* Modern Resume */
+
+.resume-modern {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+}
+
+.resume-modern .resume-header {
+  flex-shrink: 0;
+  margin-bottom: 0;
+  padding: var(--spacing-20);
+
+  background-color: #1e3a5f;
+  color: #ffffff;
+}
+
+.resume-modern .resume-header h3 {
+  color: #ffffff;
+}
+
+.resume-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: stretch;
+
+  flex: 1;
+  min-height: 0;
+}
+
+.resume-sidebar {
+  min-width: 0;
+  padding: var(--spacing-12);
+  background-color: #f1f5f9;
+}
+
+.resume-main {
+  min-width: 0;
+  padding: var(--spacing-12);
+}
+
+/* Minimal Resume */
+
+.resume-minimal .resume-header {
+  margin-bottom: var(--spacing-24);
+  text-align: center;
+}
+
+.resume-minimal .resume-header h3 {
+  color: #0f172a;
+  letter-spacing: -0.5px;
+}
+
+.resume-minimal .resume-section {
+  margin-bottom: var(--spacing-16);
+}
+
+.resume-minimal .resume-section h4 {
+  color: #334155;
+  letter-spacing: 0.6px;
+}
+
+/* Template Information */
+
+.template-information {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: var(--spacing-16);
+
+  padding: var(--spacing-24);
+}
+
+.template-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--spacing-8);
+}
+
+.template-title h3 {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+}
+
+.template-badge {
+  padding: var(--spacing-4) var(--spacing-8);
+
+  background-color: var(--color-selected);
+  color: var(--color-primary);
+  border-radius: 5px;
+
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+}
+
+.template-information p {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  line-height: 1.7;
+}
+
+.template-information .btn {
+  width: 100%;
+  margin-top: auto;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+/* Tablets */
+
+@media (max-width: 1024px) {
+  .templates-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile Devices */
+
+@media (max-width: 768px) {
+  .templates-section {
+    padding-block: var(--spacing-48);
+  }
+
+  .templates-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--spacing-20);
+  }
+
+  .template-preview {
+    padding: var(--spacing-24);
+  }
+}
+
+/* Small Mobile Devices */
+
+@media (max-width: 480px) {
+  .template-information {
+    padding: var(--spacing-20);
+  }
+
+  .template-preview {
+    padding: var(--spacing-16);
+  }
+}

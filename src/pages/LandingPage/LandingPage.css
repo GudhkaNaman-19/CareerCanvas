@@ -1,0 +1,85 @@
+/* ========================================
+   LANDING PAGE - SHARED STYLES
+   ======================================== */
+
+.landing-page {
+  --landing-shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+  --landing-shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --landing-shadow-lg: 0 20px 48px rgba(15, 23, 42, 0.12);
+
+  background-color: var(--color-surface);
+}
+
+.landing-page .container {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin-inline: auto;
+  padding-inline: var(--spacing-24);
+}
+
+.landing-page section[id] {
+  scroll-margin-top: 100px;
+}
+
+/* Section Headings */
+
+.section-heading {
+  max-width: 680px;
+  margin-inline: auto;
+  margin-bottom: var(--spacing-48);
+  text-align: center;
+}
+
+.section-eyebrow {
+  display: inline-block;
+  margin-bottom: var(--spacing-12);
+
+  color: var(--color-primary);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
+  margin-bottom: var(--spacing-16);
+
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.25;
+  letter-spacing: -0.8px;
+}
+
+.section-heading p {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-base);
+  line-height: 1.7;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+/* Mobile Devices */
+
+@media (max-width: 768px) {
+  .landing-page .container {
+    padding-inline: var(--spacing-20);
+  }
+
+  .section-heading {
+    margin-bottom: var(--spacing-32);
+  }
+
+  .section-heading h2 {
+    font-size: var(--font-size-xl);
+  }
+}
+
+/* Small Mobile Devices */
+
+@media (max-width: 480px) {
+  .landing-page .container {
+    padding-inline: var(--spacing-16);
+  }
+}

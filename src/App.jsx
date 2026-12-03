@@ -1,8 +1,9 @@
 import './App.css';
+import LandingPage from './pages/LandingPage/LandingPage';
 
 function App(){
   return (
-    <h1>CareerCanvas</h1>
+    <LandingPage />
   )
 }
 
